@@ -32,8 +32,8 @@ Although by importing the project interruptions should work, here it is the expl
     5. Following the example, find the line for port B, which looks like the following:
         IntDefaultHandler,                      // GPIO Port B
 
-    6. Change IntDefaultHandler by GPIOPortB_Handler or any other name. If the example is followed, the modified line should look like
-    this:
+    6. Change IntDefaultHandler by GPIOPortB_Handler or any other name. If the example is followed, the modified 
+    line should look like this:
         GPIOPortB_Handler,                      // GPIO Port B
 
 Save the file. Now you should be able to write the interrupt function.
