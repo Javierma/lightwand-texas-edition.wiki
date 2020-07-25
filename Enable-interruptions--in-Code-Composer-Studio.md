@@ -10,7 +10,8 @@ Although by importing the project interruptions should work, here it is the expl
     //*****************************************************************************
     // To be added by user
 
-    3. Below the section, add as many interrupt function/handlers headers as you wish. For example, to create a handler for interrupts in port B, you can add the line static void GPIOPortB_Handler(void);
+    3. Below the section, add as many interrupt function/handlers headers as you wish. 
+    For example, to create a handler for interrupts in port B, you can add the line static void GPIOPortB_Handler(void);
 
     4. Go to the next section, which should be similar to the following:
     //*****************************************************************************
@@ -28,7 +29,8 @@ Although by importing the project interruptions should work, here it is the expl
         ResetISR,                               // The reset handler
         NmiSR,                                  // The NMI handler
 
-    5. Following the example, find the line for port B, which looks like the following:     IntDefaultHandler,                      // GPIO Port B
+    5. Following the example, find the line for port B, which looks like the following:
+        IntDefaultHandler,                      // GPIO Port B
 
     6. Change IntDefaultHandler by GPIOPortB_Handler
 
