@@ -1,8 +1,6 @@
-Here you will see a code example to detect and handle interrupts in Port B pins. In order to do so, the steps to be followed are:
+Here you will see a code example to detect and handle interrupts in Port B pins. In order to do so, first make sure that [interrupts are enabled](https://github.com/Javierma/lightwand-texas-edition/wiki/Enable-interruptions--in-Code-Composer-Studio). Once done, the steps to be followed are:
 
-    1. Enable interrupts. If not done, check how to do it [here](https://github.com/Javierma/lightwand-texas-edition/wiki/Enable-interruptions--in-Code-Composer-Studio)
- 
-    2. Add a function to define the behavior of the pins and what should be detected (high level, low level, rising edge or falling edge). 
+    1. Add a function to define the behavior of the pins and what should be detected (high level, low level, rising edge or falling edge). 
     This can be an example code for PB0 and PB1 pins, detecting falling edges:
         void config_interrupt_pins(void)
         {
@@ -24,7 +22,7 @@ Here you will see a code example to detect and handle interrupts in Port B pins.
 	        IntMasterEnable();			//Enable global interrupts
         }
 
-    3. Add the interrupt handler code. Following the interrupt enable example, the handler will be GPIOPortB_Handler
+    2. Add the interrupt handler code. Following the interrupt enable example, the handler will be GPIOPortB_Handler
         void GPIOPortB_Handler(void)
         {
             //Add your code here
