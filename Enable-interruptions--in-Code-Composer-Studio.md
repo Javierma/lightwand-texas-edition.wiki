@@ -10,8 +10,8 @@ Although by importing the project interruptions should work, here it is the expl
     //*****************************************************************************
     // To be added by user
 
-    3. Below the section, add as many interrupt function/handlers headers as you wish. 
-    For example, to create a handler for interrupts in port B, you can add the line static void GPIOPortB_Handler(void);
+    3. Below the section, add as many interrupt function/handlers headers as you wish. For example, to create a handler for interrupts in port B, 
+    you can add the line static void GPIOPortB_Handler(void);
 
     4. Go to the next section, which should be similar to the following:
     //*****************************************************************************
