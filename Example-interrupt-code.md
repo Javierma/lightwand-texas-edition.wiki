@@ -30,3 +30,5 @@ Here you will see a code example to detect and handle interrupts in Port B pins.
         }
 
 Now you should be able to detect the falling edge interrupts in PB0 and PB1 pins
+
+Full information of how interrupts work and behave can be found at [http://users.ece.utexas.edu/~valvano/Volume1/E-Book/C12_Interrupts.htm](http://users.ece.utexas.edu/~valvano/Volume1/E-Book/C12_Interrupts.htm)
